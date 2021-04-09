@@ -12,7 +12,7 @@ We can find specific Dokter name by type their name on search screean as u can s
 
 ![search menu](https://github.com/chaedirdwiantara/TrustMedisAssesment/blob/5582cf1d61168b71ca1fa6cea4cc65d80db4accb/SNK_Consultation/src/assets/images/Search%20Menu.png)
 
-### 2. Detail Doctor Screen
+### 2. Detail Dokter Screen
 After choosing a Dokter we'll navigate to description Dokter screen as u can see from below picture
 
 ![detail doctor](https://github.com/chaedirdwiantara/TrustMedisAssesment/blob/5582cf1d61168b71ca1fa6cea4cc65d80db4accb/SNK_Consultation/src/assets/images/Dokter%20Detail.png)
